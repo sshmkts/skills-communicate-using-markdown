@@ -7,3 +7,9 @@ Added picture to the code
 var myVar = "Hello, world!";
 ```
 added the 2nd code example
+
+- [ ] Turn on GitHub Pages
+- [ ] Outline my portfolio
+- [ ] Introduce myself to the world
+
+
